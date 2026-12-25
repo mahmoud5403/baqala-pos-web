@@ -1,0 +1,10 @@
+{
+  "name": "سيستم البقالة — نقطة البيع والإدارة",
+  "short_name": "بقالة POS",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#059669",
+  "lang": "ar",
+  "dir": "rtl"
+}
